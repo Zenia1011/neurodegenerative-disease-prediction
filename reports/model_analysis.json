@@ -1,0 +1,96 @@
+{
+  "motor_UPDRS": {
+    "MAE": 0.41434019315323406,
+    "RMSE": 0.6071854143683842,
+    "R2": 0.994420281845712,
+    "top_features": [
+      {
+        "Feature": "age",
+        "Importance": 0.6248170175965883
+      },
+      {
+        "Feature": "sex",
+        "Importance": 0.09007249475978026
+      },
+      {
+        "Feature": "DFA",
+        "Importance": 0.0804515493534819
+      },
+      {
+        "Feature": "RPDE",
+        "Importance": 0.030870778244008967
+      },
+      {
+        "Feature": "HNR",
+        "Importance": 0.028178645703910023
+      },
+      {
+        "Feature": "Jitter(Abs)",
+        "Importance": 0.023256947000180397
+      },
+      {
+        "Feature": "PPE",
+        "Importance": 0.016844564747408225
+      },
+      {
+        "Feature": "Shimmer:APQ11",
+        "Importance": 0.01184422551055865
+      },
+      {
+        "Feature": "NHR",
+        "Importance": 0.011301250459052876
+      },
+      {
+        "Feature": "Shimmer:APQ5",
+        "Importance": 0.011088989978444447
+      }
+    ]
+  },
+  "total_UPDRS": {
+    "MAE": 0.509850436271246,
+    "RMSE": 0.7409723600322979,
+    "R2": 0.995203909201675,
+    "top_features": [
+      {
+        "Feature": "age",
+        "Importance": 0.6321797297523175
+      },
+      {
+        "Feature": "DFA",
+        "Importance": 0.08471584069481282
+      },
+      {
+        "Feature": "sex",
+        "Importance": 0.08371351114108777
+      },
+      {
+        "Feature": "HNR",
+        "Importance": 0.031009806071508984
+      },
+      {
+        "Feature": "RPDE",
+        "Importance": 0.029963890104954902
+      },
+      {
+        "Feature": "Jitter(Abs)",
+        "Importance": 0.023488374012964625
+      },
+      {
+        "Feature": "PPE",
+        "Importance": 0.016310032255900175
+      },
+      {
+        "Feature": "Shimmer:APQ11",
+        "Importance": 0.010919278696375509
+      },
+      {
+        "Feature": "Shimmer:APQ3",
+        "Importance": 0.01029930194141265
+      },
+      {
+        "Feature": "Shimmer:APQ5",
+        "Importance": 0.010107965997840534
+      }
+    ]
+  }
+}

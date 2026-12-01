@@ -1,0 +1,26 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dataset and temporary test data
+data/parkinsons_updrs.data
+data/test_input.csv
+
+# Keep the input template
+!data/prediction_input_template.csv
+
+# Trained model files
+models/*.joblib
+
+# Temporary prediction output
+reports/new_predictions.csv
+
+# Development backups
+src/*_backup.py
+reports/*_backup.json
+
+# OS and editor files
+.DS_Store
+.vscode/

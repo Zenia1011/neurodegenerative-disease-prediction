@@ -1,0 +1,52 @@
+{
+  "training_cutoff": 0.7,
+  "participants": 42,
+  "training_records": 4095,
+  "testing_records": 1780,
+  "features": [
+    "age",
+    "sex",
+    "Jitter(%)",
+    "Jitter(Abs)",
+    "Jitter:RAP",
+    "Jitter:PPQ5",
+    "Jitter:DDP",
+    "Shimmer",
+    "Shimmer(dB)",
+    "Shimmer:APQ3",
+    "Shimmer:APQ5",
+    "Shimmer:APQ11",
+    "Shimmer:DDA",
+    "NHR",
+    "HNR",
+    "RPDE",
+    "DFA",
+    "PPE"
+  ],
+  "targets": {
+    "motor_UPDRS": {
+      "extra_trees": {
+        "MAE": 3.027117615423194,
+        "RMSE": 3.902696223927483,
+        "R2": 0.7775099740215845
+      },
+      "baseline": {
+        "MAE": 6.89418972815574,
+        "RMSE": 8.320819543383482,
+        "R2": -0.011377428837216375
+      }
+    },
+    "total_UPDRS": {
+      "extra_trees": {
+        "MAE": 3.854053122546709,
+        "RMSE": 4.837697562286591,
+        "R2": 0.8036793476487691
+      },
+      "baseline": {
+        "MAE": 8.704054775143709,
+        "RMSE": 11.018485993986063,
+        "R2": -0.018432870826868397
+      }
+    }
+  }
+}

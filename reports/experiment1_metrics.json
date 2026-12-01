@@ -1,0 +1,33 @@
+{
+  "dataset_rows": 5875,
+  "feature_count": 19,
+  "train_participants": 33,
+  "test_participants": 9,
+  "targets": {
+    "motor_UPDRS": {
+      "extra_trees": {
+        "MAE": 7.393268034098076,
+        "RMSE": 8.237733451561231,
+        "R2": -0.16388384844094084
+      },
+      "mean_baseline": {
+        "MAE": 6.906870374511379,
+        "RMSE": 7.815368829395656,
+        "R2": -0.04759430181006552
+      }
+    },
+    "total_UPDRS": {
+      "extra_trees": {
+        "MAE": 8.684834474471437,
+        "RMSE": 10.091855316783192,
+        "R2": -0.22910538616823595
+      },
+      "mean_baseline": {
+        "MAE": 7.990715879083482,
+        "RMSE": 9.466997342361209,
+        "R2": -0.08161225943107309
+      }
+    }
+  },
+  "split_method": "GroupShuffleSplit by subject# (80/20 approximately)"
+}
